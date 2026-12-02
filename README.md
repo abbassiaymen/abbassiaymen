@@ -4,6 +4,7 @@ Aymen Abbassi
 🔐 Cybersecurity | 🌐 Networking | 🐧 Linux Administration | 💻 Software Development
 
 About Me
+
 Passionate about cybersecurity, network infrastructure, Linux systems, and practical IT solutions.
 
 Currently building projects involving:
@@ -26,7 +27,9 @@ Git & GitHub
 Web & Databases
 WordPress
 MySQL
+
 Current Goals
+
 Improve Cybersecurity Skills
 Expand Linux Administration Knowledge
 Build More Open-Source Projects
