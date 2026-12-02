@@ -33,13 +33,13 @@ Currently building projects involving:
 - VirtualBox
 - OPNsense
 - Git & GitHub
-- Microsoft azure
+- Microsoft Azure
 - Cisco 
 
 ### Web & Databases
 - WordPress
 - MySQL
-- Pstgresql
+- PostgreSQL
   
 ---
 
